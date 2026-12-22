@@ -390,6 +390,8 @@
 | [What's My Screen Resolution](http://whatsmyscreenresolution.com/) | An Online tool to check screen resolution of any display device. |
 | [WebGradients](https://webgradients.com/) | Free collection of background gradients that you can use as content backdrops in any part of your website. |
 
+| [PixelArtHive](https://pixelarthive.com/) | Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally. |
+
 <p align="right"><a href="#table-of-contents"><b>↥ Back to top</b></a></p>
 
 ## CDN library
